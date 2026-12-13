@@ -1,0 +1,13 @@
+name = "cmlc-audiogram"
+compatibility_date = "2026-06-01"
+pages_build_output_dir = "."
+
+# Workers AI — ใช้ Whisper ถอดเสียง (ต้องเปิด Workers AI ในบัญชี Cloudflare)
+[ai]
+binding = "AI"
+
+# Admin settings (API key stored permanently)
+[[kv_namespaces]]
+binding = "SETTINGS"
+id = "fda0485b396f4fe6a96f73658c99363b"
+
